@@ -34,7 +34,7 @@ function defaultOnUnauthorized(_req: Request): Response {
       message:
         'You must pay for access to this resource. ' +
         'Include your wallet address in the x-payer-wallet header and call POST /pay first.',
-      docs: 'https://docs.mainlayer.xyz/access-control',
+      docs: 'https://docs.mainlayer.fr/access-control',
     }),
     {
       status: 402,

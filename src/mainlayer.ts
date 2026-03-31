@@ -3,7 +3,7 @@
  * Used internally by tools and server utilities.
  */
 
-export const MAINLAYER_BASE_URL = 'https://api.mainlayer.xyz';
+export const MAINLAYER_BASE_URL = 'https://api.mainlayer.fr';
 
 export class MainlayerError extends Error {
   constructor(

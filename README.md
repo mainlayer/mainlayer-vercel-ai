@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue)](https://www.typescriptlang.org/)
 
-Vercel AI SDK integration for [Mainlayer](https://mainlayer.xyz) — payment infrastructure for AI agents.
+Vercel AI SDK integration for [Mainlayer](https://mainlayer.fr) — payment infrastructure for AI agents.
 
 Add payment paywalls, agent monetization, and access control to your AI applications in minutes.
 
@@ -429,9 +429,9 @@ All browser-facing hooks delegate to server-side route handlers. The Mainlayer A
 
 ## Support
 
-- Documentation: [https://docs.mainlayer.xyz](https://docs.mainlayer.xyz)
+- Documentation: [https://docs.mainlayer.fr](https://docs.mainlayer.fr)
 - GitHub Issues: [https://github.com/mainlayer/mainlayer-vercel-ai/issues](https://github.com/mainlayer/mainlayer-vercel-ai/issues)
-- Email: [hello@mainlayer.xyz](mailto:hello@mainlayer.xyz)
+- Email: [hello@mainlayer.fr](mailto:hello@mainlayer.fr)
 
 ---
 

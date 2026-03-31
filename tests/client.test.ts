@@ -11,7 +11,7 @@ import type { Resource, PayResult, EntitlementResult } from '../src/types';
 // ---------------------------------------------------------------------------
 
 const TEST_API_KEY = 'test_api_key_123';
-const BASE_URL = 'https://api.mainlayer.xyz';
+const BASE_URL = 'https://api.mainlayer.fr';
 
 function makeClient(overrides: { baseUrl?: string } = {}): MainlayerClient {
   return new MainlayerClient({

@@ -38,7 +38,7 @@ export interface CreateMainlayerToolsOptions {
 
   /**
    * Override the Mainlayer base URL (useful for testing).
-   * @default 'https://api.mainlayer.xyz'
+   * @default 'https://api.mainlayer.fr'
    */
   baseUrl?: string;
 }

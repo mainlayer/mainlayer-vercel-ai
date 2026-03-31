@@ -116,7 +116,7 @@ export default function StreamingPaywallPage(): JSX.Element {
 
           <p className="mt-3 text-xs text-gray-400">
             Powered by{' '}
-            <a href="https://mainlayer.xyz" className="underline">
+            <a href="https://mainlayer.fr" className="underline">
               Mainlayer
             </a>
           </p>

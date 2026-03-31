@@ -31,7 +31,7 @@ import type {
   RevenueAnalytics,
 } from './types';
 
-export const MAINLAYER_BASE_URL = 'https://api.mainlayer.xyz';
+export const MAINLAYER_BASE_URL = 'https://api.mainlayer.fr';
 
 // ---------------------------------------------------------------------------
 // Error class
