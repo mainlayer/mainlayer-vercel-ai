@@ -1,0 +1,101 @@
+{
+  "name": "@mainlayer/vercel-ai",
+  "version": "0.1.0",
+  "description": "Vercel AI SDK integration for Mainlayer — payment infrastructure for AI agents",
+  "license": "MIT",
+  "author": "Mainlayer <hello@mainlayer.xyz>",
+  "homepage": "https://mainlayer.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mainlayer/mainlayer-vercel-ai"
+  },
+  "bugs": {
+    "url": "https://github.com/mainlayer/mainlayer-vercel-ai/issues"
+  },
+  "keywords": [
+    "mainlayer",
+    "vercel",
+    "ai",
+    "sdk",
+    "payments",
+    "ai-agents",
+    "monetization",
+    "nextjs"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./client": {
+      "import": "./dist/client.mjs",
+      "require": "./dist/client.js",
+      "types": "./dist/client.d.ts"
+    },
+    "./tools": {
+      "import": "./dist/tools.mjs",
+      "require": "./dist/tools.js",
+      "types": "./dist/tools.d.ts"
+    },
+    "./hooks": {
+      "import": "./dist/hooks-public.mjs",
+      "require": "./dist/hooks-public.js",
+      "types": "./dist/hooks-public.d.ts"
+    },
+    "./middleware": {
+      "import": "./dist/middleware.mjs",
+      "require": "./dist/middleware.js",
+      "types": "./dist/middleware.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.build.json",
+    "build:watch": "tsc --project tsconfig.build.json --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src tests --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "ai": ">=3.0.0",
+    "zod": ">=3.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/react-hooks": "^8.0.0",
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "sideEffects": false
+}
